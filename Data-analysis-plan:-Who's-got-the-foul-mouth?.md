@@ -34,7 +34,7 @@ __Reddit__
 
 # Measures
 
-*Twitter and Reddit data will be analyzed separately.
+*Twitter and Reddit data will be analyzed separately.*
 
 __Primary__
 +   Number of profane words per 1000 words in feeds per city
